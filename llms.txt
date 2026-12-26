@@ -1,0 +1,8 @@
+# Quarto
+
+4-up generative print-plate studio built from https://github.com/maximusmaximus/atelier.
+
+- Live: https://quarto.maxinfeld-artshow.workers.dev
+- Pages: https://maximusmaximus.github.io/quarto/
+- MCP: https://quarto.maxinfeld-artshow.workers.dev/mcp
+- Stdio: `node scripts/mcp-stdio.mjs`

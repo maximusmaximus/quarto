@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Quarto — 4-Up Generative Print-Plate Studio</title>
+  <link rel="mcp" href="/mcp" />
+  <link rel="alternate" type="text/markdown" href="/llms.txt" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="boot-loader" class="boot-loader" role="status" aria-label="Loading Quarto">
+    <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+      <rect class="fold-q" x="8" y="8" width="22" height="22" />
+      <rect class="fold-q" x="34" y="8" width="22" height="22" />
+      <rect class="fold-q" x="8" y="34" width="22" height="22" />
+      <rect class="fold-q" x="34" y="34" width="22" height="22" />
+      <circle class="reg-dot" cx="32" cy="32" r="4" />
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <div>
+      <h1>Quarto</h1>
+      <p class="subtitle">One seed fans out into four contrasting print plates—switch a single prefix glyph and steer strokes mid-plot.</p>
+    </div>
+    <div id="pages-banner" class="banner" hidden>
+      Static GitHub Pages demo — cloud sync, phone pairing &amp; live OG cards run on <a href="https://quarto.maxinfeld-artshow.workers.dev">Quarto Cloud</a>.
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel" aria-labelledby="prefix-h">
+      <div class="head">
+        <h2 id="prefix-h">Prefix Grammar Bar</h2>
+        <button class="info-btn" type="button" aria-label="About Prefix Grammar Bar" aria-expanded="false" aria-controls="info-prefix">i</button>
+      </div>
+      <div id="info-prefix" class="popover" hidden>Change the first character (G, R, W, T, M, C) to switch the entire compositional grammar without changing your seed.</div>
+      <div class="row">
+        <input id="motif-input" type="text" value="G:harmonic-flora-04" aria-label="Prefixed motif seed" />
+        <button id="shuffle-btn" type="button">Shuffle</button>
+      </div>
+      <div id="prefix-pills" class="pills" role="group" aria-label="Grammar mode prefixes"></div>
+      <label for="density-input">Density: <span id="density-val">0.72</span></label>
+      <input id="density-input" type="range" min="0.2" max="0.95" step="0.02" value="0.72" />
+    </section>
+
+    <section class="panel" aria-labelledby="sheet-h">
+      <div class="head">
+        <h2 id="sheet-h">Quarto Sheet (4-Up)</h2>
+        <button class="info-btn" type="button" aria-label="About Quarto Sheet" aria-expanded="false" aria-controls="info-sheet">i</button>
+      </div>
+      <div id="info-sheet" class="popover" hidden>Four independent aesthetic engines render the same motif side by side. Click any plate to promote it to the Interruptible Plotter.</div>
+      <div id="sheet-grid" class="sheet-grid"></div>
+    </section>
+
+    <div class="lower-grid">
+      <section class="panel" aria-labelledby="plot-h">
+        <div class="head">
+          <h2 id="plot-h">Interruptible Plotter</h2>
+          <button class="info-btn" type="button" aria-label="About Interruptible Plotter" aria-expanded="false" aria-controls="info-plot">i</button>
+        </div>
+        <div id="info-plot" class="popover" hidden>Progressive stroke renderer. Hold/Interrupt freezes the next stroke immediately without losing your cursor so you can critique or redirect.</div>
+        <canvas id="studio-canvas" width="640" height="420" aria-label="Focused studio plate"></canvas>
+        <div class="row">
+          <button id="plot-btn" type="button" class="primary">Plot / Resume</button>
+          <button id="hold-btn" type="button">Hold / Interrupt</button>
+          <button id="redirect-btn" type="button">Redirect Grammar</button>
+        </div>
+        <p id="plot-status" class="muted" role="status"></p>
+      </section>
+
+      <section class="panel" aria-labelledby="proof-h">
+        <div class="head">
+          <h2 id="proof-h">Proofread &amp; Share</h2>
+          <button class="info-btn" type="button" aria-label="About Proofread and Share" aria-expanded="false" aria-controls="info-proof">i</button>
+        </div>
+        <div id="info-proof" class="popover" hidden>Checks ink-on-paper WCAG contrast and density budget, exports vector SVG/PNG or .quarto.json, and generates remixable share links.</div>
+        <p id="proof-summary" class="status"></p>
+        <div class="row">
+          <button id="svg-btn" type="button">Export SVG</button>
+          <button id="png-btn" type="button">Export PNG</button>
+          <button id="json-btn" type="button">Export JSON</button>
+          <button id="share-btn" type="button" class="primary">Copy Share Link</button>
+          <button id="pair-btn" type="button">Pair Phone</button>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="/privacy">Privacy &amp; Cookies</a> ·
+    <a href="/terms">Terms</a> ·
+    <a href="/llms.txt">For AI Agents (MCP / llms.txt)</a> ·
+    <a href="https://github.com/maximusmaximus/quarto">GitHub</a> ·
+    <a href="https://github.com/maximusmaximus/atelier">Atelier Spec</a>
+  </footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

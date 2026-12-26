@@ -1,0 +1,7 @@
+{
+  "name": "quarto",
+  "version": "1.0.0",
+  "description": "4-up generative print-plate studio with prefix grammars and MCP.",
+  "mcpServers": { "quarto": { "httpUrl": "https://quarto.maxinfeld-artshow.workers.dev/mcp", "timeout": 30000 } },
+  "contextFileName": "GEMINI.md"
+}

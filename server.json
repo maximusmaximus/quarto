@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.maximusmaximus/quarto",
+  "title": "Quarto",
+  "description": "4-up generative print-plate studio with prefix-switched grammars, SVG export, and remote MCP.",
+  "websiteUrl": "https://quarto.maxinfeld-artshow.workers.dev",
+  "repository": { "url": "https://github.com/maximusmaximus/quarto", "source": "github" },
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://quarto.maxinfeld-artshow.workers.dev/mcp" }]
+}
