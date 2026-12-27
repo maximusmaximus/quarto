@@ -6,7 +6,7 @@
 @media (prefers-color-scheme: light) {
   :root {
     --bg: #f3f0e9; --card: #ffffff; --fg: #161922; --muted: #4b556b;
-    --line: #d6d1c6; --accent: #c43222;
+    --line: #d6d1c6; --accent: #9e2517;
   }
 }
 * { box-sizing: border-box; }

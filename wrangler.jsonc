@@ -16,6 +16,15 @@
     "SPEC_REPO": "maximusmaximus/atelier",
     "PAGES_URL": "https://maximusmaximus.github.io/quarto/"
   },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "quarto-db", "database_id": "9520881c-aad6-43cf-a19f-dc7eb95d7ef1" }
+  ],
+  "r2_buckets": [
+    { "binding": "MEDIA", "bucket_name": "quarto-media" }
+  ],
+  "kv_namespaces": [
+    { "binding": "KV", "id": "1ed57e450e214d7a84db8726af521b05" }
+  ],
   "durable_objects": {
     "bindings": [
       { "name": "PAIRING_ROOM", "class_name": "PairingRoom" }
@@ -31,7 +40,16 @@
     },
     "production": {
       "name": "quarto",
-      "vars": { "APP_NAME": "quarto", "APP_TITLE": "Quarto", "SPEC_REPO": "maximusmaximus/atelier", "PAGES_URL": "https://maximusmaximus.github.io/quarto/" }
+      "vars": { "APP_NAME": "quarto", "APP_TITLE": "Quarto", "SPEC_REPO": "maximusmaximus/atelier", "PAGES_URL": "https://maximusmaximus.github.io/quarto/" },
+      "d1_databases": [
+        { "binding": "DB", "database_name": "quarto-db", "database_id": "9520881c-aad6-43cf-a19f-dc7eb95d7ef1" }
+      ],
+      "r2_buckets": [
+        { "binding": "MEDIA", "bucket_name": "quarto-media" }
+      ],
+      "kv_namespaces": [
+        { "binding": "KV", "id": "1ed57e450e214d7a84db8726af521b05" }
+      ]
     }
   }
 }
