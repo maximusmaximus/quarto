@@ -49,7 +49,12 @@
       ],
       "kv_namespaces": [
         { "binding": "KV", "id": "1ed57e450e214d7a84db8726af521b05" }
-      ]
+      ],
+      "durable_objects": {
+        "bindings": [
+          { "name": "PAIRING_ROOM", "class_name": "PairingRoom" }
+        ]
+      }
     }
   }
 }
